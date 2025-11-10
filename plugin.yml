@@ -1,0 +1,7 @@
+name: SelfOp
+version: S_Ryan
+main: net.src_dev.selfop.SelfOp
+commands:
+  selfop:
+  op:
+  deop:
